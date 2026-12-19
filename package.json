@@ -1,0 +1,20 @@
+{
+  "name": "assignment1-turarbek",
+  "version": "1.0.0",
+  "description": "Assignment 1 - Server-Side Programming Fundamentals with Node.js (Events API)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "rest-api",
+    "events"
+  ],
+  "author": "Nurakhmet Turarbek",
+  "license": "ISC",
+  "dependencies": {}
+}
